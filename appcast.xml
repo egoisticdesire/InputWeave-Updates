@@ -1,8 +1,19 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>InputWeave</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Sun, 13 Dec 2026 01:24:32 +0400</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/egoisticdesire/InputWeave-Updates/releases/download/v0.1.0-test.9/InputWeave-0.1.0-b9.zip" length="27207503" type="application/octet-stream" sparkle:edSignature="YW5LRj4AW7Gp3gmMMNoP748AwLN45Z1W2uB+qYoW0THl3ep1wZmQRrHU3fMqx6PXQaH/a4z0cEhM6kqzVUDaAQ=="/>
+        </item>
         <item>
             <title>0.1.0</title>
             <pubDate>Mon, 07 Dec 2026 15:20:55 +0000</pubDate>
@@ -10,7 +21,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/egoisticdesire/InputWeave-Updates/releases/download/v0.1.0-test.8/InputWeave-0.1.0-b8.zip" length="26782306" type="application/octet-stream" sparkle:edSignature="7uNbWj2RuE0uE6qf1La6wbH/F+F6S5ZF4Z2A4Iw+xzp3RiZ9DnlPkGYp68OTbEWXTI/9cM2Ql9LL88NGWJZVBQ=="></enclosure>
+            <enclosure url="https://github.com/egoisticdesire/InputWeave-Updates/releases/download/v0.1.0-test.8/InputWeave-0.1.0-b8.zip" length="26782306" type="application/octet-stream" sparkle:edSignature="7uNbWj2RuE0uE6qf1La6wbH/F+F6S5ZF4Z2A4Iw+xzp3RiZ9DnlPkGYp68OTbEWXTI/9cM2Ql9LL88NGWJZVBQ=="/>
         </item>
         <item>
             <title>0.1.0</title>
@@ -19,7 +30,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/egoisticdesire/InputWeave-Updates/releases/download/v0.1.0-test.7/InputWeave-0.1.0-b7.zip" length="21458377" type="application/octet-stream" sparkle:edSignature="aOqabcxCzx7vPLdDiFXd0jJB0VEsZ2Eggqqz8a+Iq66fGHeaV20GYPZ3NnEiZuMFrljr9EtutxOuQVDRZpIjAg=="></enclosure>
+            <enclosure url="https://github.com/egoisticdesire/InputWeave-Updates/releases/download/v0.1.0-test.7/InputWeave-0.1.0-b7.zip" length="21458377" type="application/octet-stream" sparkle:edSignature="aOqabcxCzx7vPLdDiFXd0jJB0VEsZ2Eggqqz8a+Iq66fGHeaV20GYPZ3NnEiZuMFrljr9EtutxOuQVDRZpIjAg=="/>
         </item>
         <item>
             <title>0.1.0</title>
@@ -28,7 +39,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/egoisticdesire/InputWeave-Updates/releases/download/v0.1.0-test.6/InputWeave-0.1.0-b6.zip" length="21384549" type="application/octet-stream" sparkle:edSignature="3VyWo0mq8ML/WPiggCroJMIj90KakzOoOjE20Zu5FylGc9T9HPvsBePjK0/+fpZKCcMV6P3fRNOxcAuooqySCA=="></enclosure>
+            <enclosure url="https://github.com/egoisticdesire/InputWeave-Updates/releases/download/v0.1.0-test.6/InputWeave-0.1.0-b6.zip" length="21384549" type="application/octet-stream" sparkle:edSignature="3VyWo0mq8ML/WPiggCroJMIj90KakzOoOjE20Zu5FylGc9T9HPvsBePjK0/+fpZKCcMV6P3fRNOxcAuooqySCA=="/>
         </item>
         <item>
             <title>0.1.0</title>
@@ -37,10 +48,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/egoisticdesire/InputWeave-Updates/releases/download/v0.1.0-test.5/InputWeave-0.1.0-b5.zip" length="21372008" type="application/octet-stream" sparkle:edSignature="LqDDi8WT/MukU/VnrqLD4I4YVMzmTYcZSIqXQhaN4SudJAL6PxBhX7IZBiRO9vKfX/ZU3rGC+cFoHBUzHJZ3AQ=="></enclosure>
+            <enclosure url="https://github.com/egoisticdesire/InputWeave-Updates/releases/download/v0.1.0-test.5/InputWeave-0.1.0-b5.zip" length="21372008" type="application/octet-stream" sparkle:edSignature="LqDDi8WT/MukU/VnrqLD4I4YVMzmTYcZSIqXQhaN4SudJAL6PxBhX7IZBiRO9vKfX/ZU3rGC+cFoHBUzHJZ3AQ=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: GYWdbhxtcbnQ0o91EMcpiMNH6K0khUBNTSdjy6Q/wLNFvev4vauWu+7u2lShIyUnVQ/Tdwibwu5RX2PZBoT2BQ==
-length: 3328
+</rss>
+<!-- sparkle-signatures:
+edSignature: j+q/A05lyUItTxID1csiKAll2o9GQq1Vhk/sgJ8WFPUPfHRv8YKd9kTjYljUqw6O/usdbCXkD1aUqjQQXFfHBg==
+length: 3996
 -->
